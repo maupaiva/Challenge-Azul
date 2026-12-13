@@ -125,5 +125,5 @@ challenge-azul-torre-vcp/
 ## 👨‍💻 Autor
 
 **Mauricio Paiva Barbosa**  
-Estudante de Análise e Desenvolvimento de Sistemas — **FIAP** (RM: 575638)  
-[LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fmauricio-paiva-%2F)
+Estudante de Análise e Desenvolvimento de Sistemas — **FIAP**  
+[LinkedIn](https://www.linkedin.com/in/mauricio-paiva-/)
