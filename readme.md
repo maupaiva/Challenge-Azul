@@ -69,13 +69,34 @@ A liberação da gaiola para o pátio só é habilitada após 3 confirmações:
 
 ## 🖥️ Protótipo da Plataforma (Sprint 1)
 
+🎨 **[Acessar Protótipo Interativo no Figma](https://www.figma.com/design/Blqqo4KLoSIigQ8k9aUQCt/Challenge-Azul?t=Tbt5iKKko8kUfaef-1)**
+
 O protótipo foi desenhado para uso em computadores pelos operadores e conferentes de terminal, com foco em clareza sob pressão de tempo:
 
 1. **Visão Geral do Turno (Terminal VCP):** painel radar com volumes pendentes, ocupação das 12 baias (`Normal`, `Atenção ≥ 85%`, `Saturada`) e voos na janela crítica (`< 60 min`).
+
+   <img width="1440" height="1120" alt="Tela 1 — Dashboard do Operador" src="https://github.com/user-attachments/assets/aa4ab69f-1a65-46c9-ac96-92889107a0c6" />
+
+<br>
+
 2. **Bipagem e Roteamento Guiado:** leitura de código de barras/AWB com indicação direta da baia destino, contagem regressiva do voo e histórico das últimas alocações.
+
+   <img width="1440" height="1120" alt="Tela 2 — Bipagem e Roteamento Guiado" src="https://github.com/user-attachments/assets/e604e7bb-ccd2-4fb8-8817-90816160a82b" />
+
+<br>
+
 3. **Exceção — Etiqueta Inválida:** alerta de bloqueio com redirecionamento para retenção (`R-01`).
+   <img width="1440" height="1120" alt="Voo Não Localizado" src="https://github.com/user-attachments/assets/c1695169-8a94-41e5-82b6-c4409e3782b4" />
+
+<br>
+
 4. **Exceção — Capacidade Excedida:** alerta de saturação da baia com reserva automática em baia pulmão (`04-B`).
+   <img width="1440" height="1120" alt="Tela 4 — Capacidade Excedida na Baia 04" src="https://github.com/user-attachments/assets/c775d9c6-f12c-434b-91be-1d50425454bd" />
+
+<br>
+
 5. **Fechamento de Lote e Liberação (*Gate Check*):** consolidação dos grupos de volumes na gaiola ULD, checklist de 3 etapas e bloqueio de botão até a inserção do lacre.
+   <img width="1440" height="1120" alt="Tela 5 — Fechamento de Lote e Liberação para Embarque" src="https://github.com/user-attachments/assets/392baaa8-385c-4591-87d6-5dd1089e818c" />
 
 *(As telas detalhadas e a apresentação completa da Sprint 1 estão disponíveis em `Challenge Azul.pdf`, `Desafio Azul Slides.pdf` e `Desafio Azul Telas.pdf`.)*
 
