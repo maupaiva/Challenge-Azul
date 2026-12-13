@@ -6,7 +6,7 @@
 
 
 > **Expandir a capacidade operacional sem adicionar cimento.**  
-> Projeto desenvolvido para o **Challenge Azul Logística (1º Ano — Análise e Desenvolvimento de Sistemas | FIAP)** pela equipe **AzulTech**.
+> Projeto desenvolvido para o **Challenge Azul Logística (1º Semestre — Análise e Desenvolvimento de Sistemas | FIAP)** pela equipe **AzulTech**.
 
 ---
 
