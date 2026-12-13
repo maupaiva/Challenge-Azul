@@ -104,7 +104,7 @@ O protótipo foi desenhado para uso em computadores pelos operadores e conferent
 
 ---
 
-## 📂 Estrutura Sugerida do Repositório
+## 📂 Estrutura do Repositório
 
 ```text
 challenge-azul-torre-vcp/
